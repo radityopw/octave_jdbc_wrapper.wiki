@@ -28,5 +28,10 @@ untuk driver JDBC anda dapat mengunduh dan menggunakan lebih dari 1 driver yang 
 
 7. maka di dalam subdirektori [java]/[OctaveJDBCWrapper]/ akan ada file [dist]/OctaveJDBCWrapper.jar
 
+## Setting path di Octave
 
+1. setelah melakukan git clone pada https://github.com/radityopw/octave_jdbc_wrapper.git. Maka anda juga akan mendapatkan subdirectory [octave] selain subdirectory [java]
 
+2. di dalam subdirectory tersebut terdapat script yang berguna sebagai interface ke OctaveJDBCWrapper
+
+3. buka Octave dan ketikkan addpath("<Lokasi subdirectory [octave]>");
