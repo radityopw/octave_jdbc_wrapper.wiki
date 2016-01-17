@@ -34,4 +34,4 @@ untuk driver JDBC anda dapat mengunduh dan menggunakan lebih dari 1 driver yang 
 
 2. di dalam subdirectory tersebut terdapat script yang berguna sebagai interface ke OctaveJDBCWrapper
 
-3. buka Octave dan ketikkan addpath("<Lokasi subdirectory [octave]>");
+3. buka Octave dan ketikkan addpath("< Lokasi subdirectory [octave] >");
