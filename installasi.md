@@ -18,9 +18,15 @@ untuk driver JDBC anda dapat mengunduh dan menggunakan lebih dari 1 driver yang 
 
 2. masuk ke dalam subdirektori [java]/[OctaveJDBCWrapper]/ 
 
-### jika menggunakan Ant
+3. [ jika menggunakan ant ] masuk dalam mode command line di subdirektori [java]/[OctaveJDBCWrapper]/ 
 
-3. masuk dalam mode command line di subdirektori [java]/[OctaveJDBCWrapper]/ 
+4. [ jika menggunakan ant ] ketikkan `ant clean` lalu diikuti dengan `ant jar`. langsung ke no 7
 
-4. ketikkan `ant clean` lalu diikuti dengan `ant jar`
+5. [ jika menggunakan netbeans ] buka netbeans IDE dan buka project [OctaveJDBCWrapper] di dalam subdirektori [java]
+
+6. [ jika menggunakan netbeans ] klik kanan pada project dan pilih `clean and build`
+
+7. maka di dalam subdirektori [java]/[OctaveJDBCWrapper]/ akan ada file [dist]/OctaveJDBCWrapper.jar
+
+
 
