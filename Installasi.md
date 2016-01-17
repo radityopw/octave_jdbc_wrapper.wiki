@@ -1,4 +1,4 @@
-# installasi
+# Installasi
 ## Kebutuhan tools
 install dahulu tools berikut : 
 
