@@ -14,6 +14,27 @@ Untuk Membuat koneksi ke single database, caranya cukup mudah, tahap pertama den
 
 ## Setting koneksi ke database
 
+Setelah melakukan setting java path, selanjutnya anda dapat melakukan setting koneksi pada database
+
+1. edit file radityopw_query_init.m pada subdirectory [octave]
+2. edit variabel `radityopw_query_driver` untuk memberi class driver yang akan digunakan, misalnya `radityopw_query_driver = "com.mysql.jdbc.Driver";`
+3. edit variabel `radityopw_query_url` untuk menuliskan JDBC URL, biasanya JDBC url berisi nama database, port dan ip server yang akan digunakan, misalnya `radityopw_query_url = "jdbc:mysql://localhost:3306/cdcol";`
+4. edit variabel `radityopw_query_user` untuk menentukan user name apa yang akan digunakan untuk berhubungan dengan database, misalnya `radityopw_query_user = "root";`
+5. edit variabel `radityopw_query_password = "";` untuk mengisi password , misalnya `radityopw_query_password = "";`
+
+## Mencoba query
+
+### Membuat objek connect 
+
+anda dapat membuat object connect dengan mengetikkan `conn = radityopw_query_simple_connect();`
+
+### Mencoba Select
+
+untuk melakukan select cukup mudah anda cukup melakukan `res = radityopw_query_select(conn,"SELECT * FROM cds");`. Untuk melihat hasilnya cukup ketikkan `res` , maka anda akan melihat hasil dari query anda.
+
+bahkan jika anda melakukan `res = radityopw_query_select(conn,"SELECT * FROM cds LIMIT 1");` , maka `res` akan menampilkan 1 buah baris dari database anda.
+
+
 
 
 
