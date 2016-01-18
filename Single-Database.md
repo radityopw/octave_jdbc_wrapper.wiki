@@ -34,7 +34,7 @@ untuk melakukan select cukup mudah anda cukup melakukan `res = radityopw_query_s
 
 bahkan jika anda melakukan `res = radityopw_query_select(conn,"SELECT * FROM cds LIMIT 1");` , maka `res` akan menampilkan 1 buah baris dari database anda.
 
+### Mencoba Insert / update / delete
 
-
-
-
+untuk melakukan proses insert / update / delete , caranya tidak terlalu berbeda yaitu dengan mengetikkan 
+`res = radityopw_query_non_select(conn,"INSERT INTO cds(col1,col2) values ('val1','val2')");`. `res` di sini akan bertipe boolean jika di Java , true jika berhasil, dan false jika gagal. Untuk di Octave akan bernilai 1 (True) dan 0 (False)
